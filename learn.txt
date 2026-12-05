@@ -1,0 +1,39 @@
+PYTHON ESSENTIALS FOR AWS
+
+DICTIONARIES ({})
+Must master.
+AWS commonly sends data in JSON format, which Python reads as a dictionary.
+You must know how to pull values from dictionaries.
+
+LISTS ([])
+Used to hold groups of AWS resources, such as a list of servers or S3 buckets.
+
+FOR LOOPS
+Used to loop through lists and take action.
+Example: "Stop every server in this list."
+
+FUNCTIONS (def)
+Essential for writing reusable Python code and AWS Lambda functions.
+
+IF / ELSE STATEMENTS
+Used for decision-making.
+Example: "If a database is unencrypted, take action."
+
+TRY / EXCEPT
+Used to handle errors so your script does not crash when cloud network calls or permissions fail.
+
+SKIP FOR NOW:
+
+Object-Oriented Programming (OOP / Classes)
+Complex data science libraries
+
+
+
+
+difference between two dates is represented by something called a timedelta.
+print(remaining.days)
+Output:
+7 (int value)
+
+You can add days to a date using datetime.timedelta.
+datetime.timedelta(days=7)
